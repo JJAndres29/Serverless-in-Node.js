@@ -1,0 +1,14 @@
+[build]
+
+functions = "netlify/functions"
+
+[build.environment]
+
+MY_IMPORTANT_VARIABLE = "Saludo desde aqui"
+DISCORD_WEBHOOK_URL="https://discord.com/api/webhooks/1488205972856897727/RVK0mtiXFdCAfT16iWXvwv7ftsq3HWGWVGCHMQnZDk1x0HHPYOxinSvHHo89NpoVajPl"
+
+[dev]
+
+functions = "netlify/functions"
+
+port = 8888

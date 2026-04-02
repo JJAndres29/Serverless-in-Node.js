@@ -1,0 +1,21 @@
+{
+	"geolocation": {
+		"data": {
+			"city": "Suba",
+			"country": {
+				"code": "CO",
+				"name": "Colombia"
+			},
+			"subdivision": {
+				"code": "DC",
+				"name": "Bogota D.C."
+			},
+			"timezone": "America/Bogota",
+			"latitude": 4.7307,
+			"longitude": -74.0936,
+			"postalCode": "111131"
+		},
+		"timestamp": 1774908306882
+	},
+	"siteId": "fe6db21d-f372-4d68-bc62-1555f84514a7"
+}

@@ -1,0 +1,34 @@
+functionsDirectory = "C:\\Users\\jandr\\Desktop\\NODE\\10-serverless\\netlify\\functions"
+functionsDirectoryOrigin = "config-v1"
+plugins = []
+headers = []
+redirects = []
+
+[build]
+publish = "C:\\Users\\jandr\\Desktop\\NODE\\10-serverless"
+publishOrigin = "default"
+functions = "C:\\Users\\jandr\\Desktop\\NODE\\10-serverless\\netlify\\functions"
+
+[build.environment]
+MY_IMPORTANT_VARIABLE = "Saludo desde aqui"
+DISCORD_WEBHOOK_URL = "https://discord.com/api/webhooks/1488205972856897727/RVK0mtiXFdCAfT16iWXvwv7ftsq3HWGWVGCHMQnZDk1x0HHPYOxinSvHHo89NpoVajPl"
+
+[build.processing]
+
+[build.processing.css]
+
+[build.processing.html]
+
+[build.processing.images]
+
+[build.processing.js]
+
+[build.services]
+
+[dev]
+functions = "netlify/functions"
+port = 8888.0
+
+[functions]
+
+[functions."*"]
